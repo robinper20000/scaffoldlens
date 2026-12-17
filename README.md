@@ -24,7 +24,7 @@ ScaffoldLens is being evaluated against a human-coded benchmark of 40 English ch
 | Version | Evaluation status |
 | --- | --- |
 | v0 | Benchmark scoring pending. Divergences found in initial testing are recorded in the development log. |
-| v1 | Checked against v0 on the demonstration passage and 14 test sentences (see the prompt log). Benchmark scoring pending. |
+| v1 | Checked against v0 on the demonstration passage, 14 test sentences (see the prompt log) and the 40-case constructed test suite (see tests/test-suite.md). Benchmark scoring pending. |
 
 Results will be added to this repository, with raw counts for every category, when scoring is complete.
 
@@ -65,6 +65,7 @@ No human participants are involved in the testing.
 | [data/storyweaver-text-set.csv](data/storyweaver-text-set.csv) | The 40 StoryWeaver texts used for testing |
 | [data/ScaffoldLens_blank_coding_log.xlsx](data/ScaffoldLens_blank_coding_log.xlsx) | Blank log for hand-coding the benchmark, with a sheet for the ten recoded texts |
 | [data/ScaffoldLens_scoring_workbook.xlsx](data/ScaffoldLens_scoring_workbook.xlsx) | Blank scoring spreadsheet that calculates precision, recall and F1 from raw counts |
+| [tests/test-suite.md](tests/test-suite.md) | 40 constructed test sentences, with each version's results, used to check for regressions after every change (not benchmark data) |
 
 Every change to the tool is also recorded in this repository's commit history.
 
