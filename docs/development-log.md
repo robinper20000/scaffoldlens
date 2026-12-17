@@ -26,3 +26,21 @@ A dated record of each development session: what was asked for, what was produce
 | "grandma" | Flagged as a less common word | A familiar word for most learners | Not changed in v0. Recorded as a known limitation |
 
 **Next steps:** Code the benchmark passages by hand, test v0 against them, then develop the AI-assisted v1.
+
+## v1, change 1: similes with "like" and no article (17 December 2026)
+
+**Goal:** Catch similes such as "smelled like home", which v0 missed (under-flagging).
+
+**How it was built:** One revision prompt to Claude Opus 5.5, recorded verbatim in the prompt log. Claude returned the complete updated HTML file, which was tested and then uploaded to GitHub Pages.
+
+**Divergences observed in testing:**
+
+| Text | What v1 did | What the researcher intended | Divergence type |
+| --- | --- | --- | --- |
+| "smelled like home" | Flagged as possible figurative language | Figurative language | Fixed (previously under-flagging) |
+| "looks like rain" | Flagged as possible figurative language | Literal: 'will probably rain' | Context failure |
+| "looked like friends" | Flagged as possible figurative language | Literal resemblance | Context failure |
+| "ran like the wind" | Not flagged | Figurative language | Under-flagging (not a sense verb) |
+| "I like mangoes" | Not flagged | No flag | Correct (no regression) |
+
+**Next steps:** Code the benchmark texts by hand, then rerun v0 and v1 on all 40 texts and record the counts in the scoring workbook.
