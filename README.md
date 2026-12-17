@@ -13,7 +13,7 @@ The tool is being developed by a language education researcher with no formal pr
 | Version | Status | Description |
 | --- | --- | --- |
 | v0 | Released 1 December 2026 | Rule-based prototype. Serves as the baseline for testing. |
-| v1 | Planned for 10 December 2026 | AI-assisted version, tested against the same benchmark as v0. |
+| v1 | In development | Revised through benchmark-guided prompting and tested against the same benchmark as v0. |
 
 ## What the tool flags
 
@@ -50,6 +50,8 @@ No human participants are involved in the testing.
 | [docs/development-log.md](docs/development-log.md) | A dated record of each development session, what changed and why |
 | [docs/prompt-log.md](docs/prompt-log.md) | The natural-language prompts used to generate and revise each version |
 | [data/storyweaver-text-set.csv](data/storyweaver-text-set.csv) | The 40 StoryWeaver texts used for testing |
+| [data/ScaffoldLens_blank_coding_log.xlsx](data/ScaffoldLens_blank_coding_log.xlsx) | Blank log for hand-coding the benchmark, with a sheet for the ten recoded texts |
+| [data/ScaffoldLens_scoring_workbook.xlsx](data/ScaffoldLens_scoring_workbook.xlsx) | Blank scoring spreadsheet that calculates precision, recall and F1 from raw counts |
 
 Every change to the tool is also recorded in this repository's commit history.
 
