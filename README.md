@@ -10,18 +10,31 @@ The tool is being developed by a language education researcher with no formal pr
 
 ## Current version
 
-| Version | Status | Description |
+| Version | Date | Main changes |
 | --- | --- | --- |
-| v0 | Released 1 December 2026 | Rule-based prototype. Serves as the baseline for testing. |
-| v1 | In development | Revised through benchmark-guided prompting and tested against the same benchmark as v0. |
+| v0 | 1 December 2026 | Initial rule-based analysis of vocabulary, figurative language, names and cultural references, and long or complex sentences |
+| v1 | 17 December 2026 | Also detects similes after a sense verb with no article, such as "smelled like home" |
+
+Earlier versions remain available in this repository's commit history.
+
+## Evaluation status
+
+ScaffoldLens is being evaluated against a human-coded benchmark of 40 English children's texts from StoryWeaver. Hand-coding of the benchmark is in progress, and no benchmark results have been reported yet.
+
+| Version | Evaluation status |
+| --- | --- |
+| v0 | Benchmark scoring pending. Divergences found in initial testing are recorded in the development log. |
+| v1 | Checked against v0 on the demonstration passage and 14 test sentences (see the prompt log). Benchmark scoring pending. |
+
+Results will be added to this repository, with raw counts for every category, when scoring is complete.
 
 ## What the tool flags
 
-| Feature | How v0 detects it | Suggested scaffold |
+| Feature | How the tool detects it | Suggested scaffold |
 | --- | --- | --- |
 | Less common word | Not among the 3,000 most frequent English words | Pre-teach with a picture, gesture or example sentence, and add a home-language gloss |
 | Rare or borrowed word | Not among the 25,000 most frequent English words | Gloss it, show an image, and invite students who know the word to explain it |
-| Idiom or figurative language | Matches a list of common English idioms, or a simile pattern ("as ... as a ...", "like a ...") | Explain the literal and intended meaning, and compare with expressions from students' languages |
+| Idiom or figurative language | Matches a list of common English idioms, or a simile pattern ("as ... as a ...", "like a ...", or a sense verb followed by "like", as in "smelled like home") | Explain the literal and intended meaning, and compare with expressions from students' languages |
 | Name or cultural reference | A capitalised word inside a sentence, or a capitalised word not found in the English word list | Build background knowledge with a photo, map or short explanation where the reference carries cultural meaning |
 | Long or complex sentence | More than 20 words (adjustable), or two or more subordinating words | Break into shorter sentences, chunk during shared reading, or provide a sentence frame |
 
@@ -55,9 +68,9 @@ No human participants are involved in the testing.
 
 Every change to the tool is also recorded in this repository's commit history.
 
-## Known limitations of v0
+## Known limitations
 
-v0 applies fixed rules, so it will both miss features and flag features that do not need support. For example, it treats "Centipede" in "Mr. Centipede" as a name, flags everyday words such as "grandma" as less common, and cannot tell whether a name carries cultural meaning. Documenting these divergences, and how they change in the AI-assisted version, is the purpose of the study.
+The tool applies fixed rules, so it will both miss features and flag features that do not need support. For example, it treats "Centipede" in "Mr. Centipede" as a name, flags everyday words such as "grandma" as less common, and cannot tell whether a name carries cultural meaning. v1 also flags literal uses such as "looks like rain" and still misses similes after other verbs, such as "ran like the wind". Documenting these divergences, and how they change across versions, is the purpose of the study.
 
 ## Acknowledgements
 
